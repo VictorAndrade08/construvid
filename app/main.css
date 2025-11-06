@@ -1,0 +1,87 @@
+/* ==============================
+   Construvid EC — Brand Override
+   ============================== */
+
+:root {
+  --thm-primary: #1F3A5F;              /* Azul acero profundo */
+  --thm-primary-rgb: 31, 58, 95;
+
+  --thm-secondary: #CFAF59;            /* Dorado metálico */
+  --thm-secondary-rgb: 207, 175, 89;
+
+  --thm-white: #FFFFFF;
+  --thm-black: #121212;                /* Carbón oscuro */
+  --thm-gray: #B8B8B8;                 /* Gris aluminio */
+  --thm-gray-bg: #F6F6F6;              /* Fondo neutro claro */
+
+  --thm-gradient: linear-gradient(90deg, #1F3A5F 0%, #2B5585 100%);
+
+  --thm-font-body: 'Lato', sans-serif;
+  --thm-font-heading: 'Montserrat', sans-serif;
+  --thm-font-size: 16px;
+  --thm-font-weight: 400;
+  --thm-heading-font-weight: 700;
+
+  --thm-radius: 12px;
+  --thm-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+
+  --thm-accent: #5CA3E6;
+  --thm-light: #FFFFFF;
+  --thm-dark: #121212;
+}
+
+/* === Botones === */
+.btn-primary {
+  background: var(--thm-gradient);
+  color: var(--thm-white);
+  border-radius: var(--thm-radius);
+  box-shadow: var(--thm-shadow);
+  font-weight: 600;
+  transition: all .25s ease;
+}
+.btn-primary:hover {
+  background: var(--thm-secondary);
+  color: var(--thm-dark);
+}
+
+
+.header-logo {
+  height: 45px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.sticky-menu .header-logo {
+  height: 40px;
+}
+
+.header-logo:hover {
+  transform: scale(1.04);
+}
+
+/* ==============================
+   Construvid EC — Brand Override
+   ============================== */
+
+
+/* === Ajuste fino: mover solo el menú un poco hacia la izquierda === */
+
+.main-header-one__middle {
+  margin-left: -100px; /* 🔹 Acerca el menú al logo sin afectar el resto */
+}
+
+.main-header-one__middle .navigation {
+  gap: 50px; /* 🔹 Ajusta el espacio entre los ítems */
+}
+
+.main-header-one__middle .navigation li {
+  margin: 0 8px;
+}
+
+
+
+
+
+
+
